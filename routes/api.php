@@ -80,6 +80,7 @@ Route::middleware('auth:sanctum')->group(function () {
   
         Route::get('/recent-transactions', [DashboardController::class, 'getRecentTransactions']);
         Route::get('/daily-movement-this-week', [DashboardController::class, 'getDailyMovementThisWeek']);
+        Route::get('/daily-movement-this-week', [DashboardController::class, 'getDailyMovementThisWeek']);
     });
 
   
